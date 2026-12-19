@@ -1,6 +1,6 @@
 ---
 name: sigmaos-emacs-translating-theme-directory-maintenance
-description: Maintain SigmaOS-emacs-translating-theme-directory (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-emacs-translating-theme-directory (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-emacs-translating-theme-directory Maintenance & Parity Skill
