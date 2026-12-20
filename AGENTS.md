@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-abs
+# AGENTS.md — SigmaOS-emacs-translating-theme-directory
 
 ## Build & Test
 
